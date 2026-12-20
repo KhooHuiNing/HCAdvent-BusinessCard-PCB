@@ -12,8 +12,9 @@ Now I know how to make a footprint ... this took 2 hours ...
 I dont believe the antennae would actl work but at least the idea is there right?
 
 Star shape was inspired by Hamilton, hence "Making my own Legacy!"
+Barcode is just my name :) i thought it looked cool in that spot
 
-When filming submission vid:
+During submission remember:
 -- show off footprint
 -- show f.cu
 -- show f.silkscreen
