@@ -9,5 +9,12 @@ Tried to make a star shaped business card.
 Went with (1) in the end.
 
 Now I know how to make a footprint ... this took 2 hours ...
-
 I dont believe the antennae would actl work but at least the idea is there right?
+
+Star shape was inspired by Hamilton, hence "Making my own Legacy!"
+
+When filming submission vid:
+-- show off footprint
+-- show f.cu
+-- show f.silkscreen
+-- show 3d modelling
