@@ -1,64 +1,33 @@
-import math
-import pcbnew
-
+import math, pcbnew
 board = pcbnew.GetBoard()
-
-# --- Configuration (in mm) ---
-cx, cy = 100.0, 100.0     # Center origin on the sheet
-outer_radius = 30.0       # 30 mm radius = 60 mm outer diameter
-inner_ratio = 0.45        # Depth of the star valleys
-turns = 4                 # 4 turns targets ~1.8 uH for NXP ICs
-trace_w = 0.4             # Track width (mm)
-trace_s = 0.4             # Gap between turns (mm)
-
+bbox = board.GetBoardEdgesBoundingBox()
+cx = pcbnew.ToMM(bbox.GetCenter().x) if bbox.GetWidth() > 0 else 100.0
+cy = pcbnew.ToMM(bbox.GetCenter().y) if bbox.GetHeight() > 0 else 100.0
+outer_radius, inner_ratio, turns, trace_w, trace_s = 30.0, 0.45, 4, 0.4, 0.4
 pitch = trace_w + trace_s
-
-def get_half_star_points(r_outer):
-    r_inner = r_outer * inner_ratio
-    angles_deg = [180, 162, 126, 90, 54, 18, 0]
-    radii = [
-        r_inner * 0.85,  # Left base corner
-        r_outer,         # Upper-left star point
-        r_inner,         # Inner valley
-        r_outer,         # Top star point
-        r_inner,         # Inner valley
-        r_outer,         # Upper-right star point
-        r_inner * 0.85   # Right base corner
-    ]
-    pts = []
-    for ang, rad in zip(angles_deg, radii):
-        rad_a = math.radians(ang)
-        x = cx + rad * math.cos(rad_a)
-        y = cy - rad * math.sin(rad_a)
-        pts.append((x, y))
-    return pts
-
-def add_track(p1, p2, layer, width_mm):
-    track = pcbnew.PCB_TRACK(board)
-    track.SetStart(pcbnew.VECTOR2I(pcbnew.FromMM(p1[0]), pcbnew.FromMM(p1[1])))
-    track.SetEnd(pcbnew.VECTOR2I(pcbnew.FromMM(p2[0]), pcbnew.FromMM(p2[1])))
-    track.SetWidth(pcbnew.FromMM(width_mm))
-    track.SetLayer(layer)
-    board.Add(track)
-
-# Generate spiral antenna tracks on F.Cu
-prev_end = None
+def get_pts(r_out):
+    r_in = r_out * inner_ratio
+    angles = [180, 162, 126, 90, 54, 18, 0]
+    radii = [r_in * 0.85, r_out, r_in, r_out, r_in, r_out, r_in * 0.85]
+    return [(cx + rad * math.cos(math.radians(a)), cy - rad * math.sin(math.radians(a))) for a, rad in zip(angles, radii)]
+def add_trk(p1, p2):
+    t = pcbnew.PCB_TRACK(board)
+    t.SetStart(pcbnew.VECTOR2I(pcbnew.FromMM(p1[0]), pcbnew.FromMM(p1[1])))
+    t.SetEnd(pcbnew.VECTOR2I(pcbnew.FromMM(p2[0]), pcbnew.FromMM(p2[1])))
+    t.SetWidth(pcbnew.FromMM(trace_w))
+    t.SetLayer(pcbnew.F_Cu)
+    board.Add(t)
+prev = None
 for t in range(turns):
-    r_curr = outer_radius - (t * pitch)
-    pts = get_half_star_points(r_curr)
-    
-    if prev_end is not None:
-        add_track(prev_end, pts[0], pcbnew.F_Cu, trace_w)
-        
-    for i in range(len(pts) - 1):
-        add_track(pts[i], pts[i+1], pcbnew.F_Cu, trace_w)
-        
-    next_r = outer_radius - ((t + 1) * pitch)
-    next_pts = get_half_star_points(next_r)
+    pts = get_pts(outer_radius - t * pitch)
+    if prev: add_trk(prev, pts[0])
+    for i in range(len(pts) - 1): add_trk(pts[i], pts[i+1])
+    n_pts = get_pts(outer_radius - (t + 1) * pitch)
     if t < turns - 1:
-        add_track(pts[-1], next_pts[0], pcbnew.F_Cu, trace_w)
-        prev_end = next_pts[0]
+        add_trk(pts[-1], n_pts[0])
+        prev = n_pts[0]
     else:
-        add_track(pts[-1], (cx, pts[-1][1]), pcbnew.F_Cu, trace_w)
-
+        add_trk(pts[-1], (cx, pts[-1][1]))
 pcbnew.Refresh()
+
+#exec(open("C:/Users/Huining/Desktop/Hackclub/26 Advent/(3) PCB Business card/mod.py").read())

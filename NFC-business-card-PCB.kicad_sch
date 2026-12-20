@@ -996,23 +996,13 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 85.09) (xy 102.87 82.55)
+			(xy 105.41 82.55) (xy 105.41 85.09)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1bce7160-8950-41e2-ada3-7cf3c5ea1d91")
-	)
-	(wire
-		(pts
-			(xy 106.68 80.01) (xy 102.87 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "28aecf01-3c6d-426b-bbec-756e8e933e9b")
+		(uuid "363a3423-9c84-483e-b3c5-365d3a3e04cd")
 	)
 	(wire
 		(pts
@@ -1066,6 +1056,16 @@
 	)
 	(wire
 		(pts
+			(xy 105.41 86.36) (xy 121.92 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ec81748-6af1-48aa-90d3-c3cdce061e66")
+	)
+	(wire
+		(pts
 			(xy 121.92 101.6) (xy 121.92 104.14)
 		)
 		(stroke
@@ -1073,6 +1073,26 @@
 			(type default)
 		)
 		(uuid "84bd4f35-a91e-493f-b1ae-8890720c6fba")
+	)
+	(wire
+		(pts
+			(xy 105.41 85.09) (xy 111.76 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84d5bb2a-1c39-47ee-87a8-06eb7556cac6")
+	)
+	(wire
+		(pts
+			(xy 105.41 69.85) (xy 111.76 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f60efc8-61cc-471c-aaaa-9889eb787f21")
 	)
 	(wire
 		(pts
@@ -1086,13 +1106,13 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 69.85) (xy 106.68 80.01)
+			(xy 105.41 69.85) (xy 105.41 80.01)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a3b7dcfa-8a9f-4a13-af84-ef8ebb092c7f")
+		(uuid "9bee4b9f-a8dd-4846-965d-1b77c1e74552")
 	)
 	(wire
 		(pts
@@ -1106,23 +1126,13 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 85.09) (xy 110.49 85.09)
+			(xy 102.87 82.55) (xy 105.41 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a9ea1fde-1d1f-4a0a-9cfd-f4d209b33e03")
-	)
-	(wire
-		(pts
-			(xy 121.92 86.36) (xy 105.41 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c218e025-20c7-4149-8cb3-bc8952013fc4")
+		(uuid "b93e677b-9e04-44ec-8edc-a7490c308138")
 	)
 	(wire
 		(pts
@@ -1136,13 +1146,13 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 69.85) (xy 110.49 69.85)
+			(xy 102.87 80.01) (xy 105.41 80.01)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dedff81a-a895-4b89-8b72-cfebaf7a58c2")
+		(uuid "db4b81d3-760a-4d14-b760-eeac03e3f214")
 	)
 	(wire
 		(pts
@@ -1268,88 +1278,6 @@
 		)
 	)
 	(symbol
-		(lib_id "NFC:NFC_Antenna_25x48mm")
-		(at 110.49 77.47 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "15adf50e-408c-40dd-96c6-73f47f9bbb6b")
-		(property "Reference" "AE1"
-			(at 113.03 76.1618 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "NFC_Antenna_25x48mm"
-			(at 113.03 78.7018 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "NFC:NFC_Antenna_25x48mm"
-			(at 110.49 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 110.49 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "25 x 48 mm NFC antenna etched into the PCB copper"
-			(at 110.49 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "ce484998-632c-47a2-aabd-05c1a30cf4eb")
-		)
-		(pin "1"
-			(uuid "6657e22c-0d0a-4e66-b3b5-cc228cdd7818")
-		)
-		(instances
-			(project "NFC-business-card-PCB"
-				(path "/b1c6c8a2-f513-4677-a6ca-1bd5c93dad10"
-					(reference "AE1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 121.92 97.79 0)
 		(unit 1)
@@ -1426,6 +1354,88 @@
 			(project "NFC-business-card-PCB"
 				(path "/b1c6c8a2-f513-4677-a6ca-1bd5c93dad10"
 					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NFC:NFC_Antenna_25x48mm")
+		(at 111.76 77.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2e832ffc-d8bc-4048-be27-c99755828e1f")
+		(property "Reference" "AE1"
+			(at 114.3 76.1618 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "NFC_Antenna_25x48mm"
+			(at 114.3 78.7018 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "star:Star_Spiral_Antenna"
+			(at 111.76 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "25 x 48 mm NFC antenna etched into the PCB copper"
+			(at 111.76 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "008938e3-82fb-441a-bc3c-45a0cca4df5a")
+		)
+		(pin "1"
+			(uuid "be51abd8-dcec-44fc-9fd6-20e97dfa7d58")
+		)
+		(instances
+			(project "NFC-business-card-PCB"
+				(path "/b1c6c8a2-f513-4677-a6ca-1bd5c93dad10"
+					(reference "AE1")
 					(unit 1)
 				)
 			)

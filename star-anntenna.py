@@ -11,7 +11,7 @@ points = 5               # Number of star points
 turns = 4                # Number of spiral loops
 outer_r_mm = 20.0        # Starting outer tip radius
 inner_ratio = 0.45       # Ratio of inner valley radius to outer tip radius
-pitch_mm = 0.8           # Center-to-center spacing between adjacent traces
+pitch_mm = 1.1          # Center-to-center spacing between adjacent traces
 track_width_mm = 0.3     # Copper trace width
 layer = pcbnew.F_Cu
 

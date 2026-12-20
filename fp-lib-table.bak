@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "NFC") (type "KiCad") (uri "${KIPRJMOD}/libraries/NFC.pretty") (options "") (descr "NFC antenna and NFC tag chip for this project"))
+)
