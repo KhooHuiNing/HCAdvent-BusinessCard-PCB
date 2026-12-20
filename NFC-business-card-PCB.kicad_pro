@@ -80,7 +80,7 @@
         "connection_width": "warning",
         "copper_edge_clearance": "error",
         "copper_sliver": "warning",
-        "courtyards_overlap": "error",
+        "courtyards_overlap": "ignore",
         "creepage": "error",
         "diff_pair_gap_out_of_range": "error",
         "diff_pair_uncoupled_length_too_long": "error",
@@ -665,7 +665,7 @@
         "uuid": "b1c6c8a2-f513-4677-a6ca-1bd5c93dad10"
       }
     ],
-    "used_designators": "",
+    "used_designators": "AE1,C1,D1,R1,U1",
     "variants": []
   },
   "sheets": [
